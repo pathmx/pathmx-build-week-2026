@@ -9,6 +9,16 @@ related:
 
 # 2026-07-15 — Build Week Changes
 
+## The repo ignores Claude's local project folder
+
+The workspace now git-ignores `.claude/` — Claude Code's per-repo folder holding
+local settings and skills symlinked from the tracked `.agents/skills/`. It is
+personal tooling, so it stays out of shared history while the canonical skills
+remain tracked under `.agents/skills/`. No authored Source or build output
+changed.
+
+---
+
 ## The task dashboard drops a stale demo count
 
 The [task dashboard](../tasks/index.tasks.md) result for narrowing the labs
